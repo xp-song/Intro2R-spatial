@@ -1,3 +1,5 @@
+
+
 # Intro2R-spatial
 
 This repository contains teaching materials for a workshop on analysing spatial patterns of the physical landscape. 
@@ -46,7 +48,7 @@ In the downloaded folder you will see a few important items.
 This repository contains the following:
 
 - Landsat-8 satellite images from the [U.S. Geological Survey](https://earthexplorer.usgs.gov/)
-- Singapore [Regional Master Plan 2014](https://data.gov.sg/dataset/master-plan-2014-region-boundary-web) from the Urban Redevelopment Authority
+- Singapore [Regional Master Plan 2014](https://data.gov.sg/dataset/master-plan-2014-region-boundary-web) (SVY21 projected coordinate reference system) from the Urban Redevelopment Authority
 
 <br>
 
@@ -55,4 +57,3 @@ This repository contains the following:
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons Licence" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a>
 
 Copyright (c) 2020 Song, Xiao Ping
-
